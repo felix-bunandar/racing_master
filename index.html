@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RACING</title>
+  <link rel="stylesheet" href="asset/test.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="C:\coding web dev\825230067-felix bunandar-teswebdev\asset\gambar\download.jpeg" alt="Logo">
+    <span>RACING MASTER</span>
+  </div>
+  <ul class="menu">
+    <li><a href="#About">About</a></li>
+
+    <li class="dropdown">
+  <a href="#">One  Best Tier Car ▾</a>
+  <div class="dropdown-menu">
+    <div class="dropdown-item submenu">
+      <a href="#">EXTREME ▸</a>
+      <div class="dropdown-submenu">
+        <a href="#lamborgini">lamborgini</a>
+        <a href="#phorse">phorse</a>
+         <a href="#bugati">bugati</a>
+      </div>
+    </div>
+    <div class="dropdown-item submenu">
+      <a href="#">SPORT ▸</a>
+      <div class="dropdown-submenu">
+        <a href="#nissan">nissan</a>
+        <a href="#mustang">mustang</a>
+      </div>
+       <a href="#">STANDART ▸</a>
+      <div class="dropdown-submenu">
+        <a href="#mazda">mazda</a>
+        <a href="#bmw">BMW</a>
+      </div>
+    </div>
+  </div>
+</li>
+
+    <li><a href="#popular">Popular Car</a></li>
+     <li><a href="#year">year of release</a></li>
+    <li><a href="#servis">Our Services</a></li>
+    <li><a href="#contact-us-top">Contact Us</a></li>
+  </ul>
+</nav>
+
+
+
+<!--about-->
+  <!-- Section About -->
+<section id="About" class="section about">
+  <div class="about-overlay">
+    <div class="hero-content">
+      <div class="highlight-line"></div>
+      <h1>Best Information  For You</h1>
+      <p> Most Best Game In The World</p>
+      <a href="#" class="btn">Discover More</a>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Your name..." />
+      <input type="text" placeholder="Type location..." />
+      <select>
+        <option>Shops</option>
+        <option>Hotels</option>
+        <option>Restaurants</option>
+      </select>
+      <button>Search Now</button>
+    </div>
+  </div>
+</section>
+
+<!--Popular Car-->
+
+ <section id="popular" class="popular-places">
+  <div class="section-header">
+    <p class="section-subtitle">Popular Car</p>
+    <h2 class="section-title">Some Popular Cars</h2>
+  </div>
+
+  <div class="carousel-wrapper">
+    <div class="carousel">
+  <div class="card" id="phorse"><img src="asset/gambar/download (4).jpeg" alt=""><div class="card-info"><h3>Phorse</h3><p>85 listings</p></div></div>
+  <div class="card" id="lamborgini"><img src="asset/gambar/download (5).jpeg" alt=""><div class="card-info"><h3>Lamborgini</h3><p>76 listings</p></div></div>
+  <div class="card" id="nissan"><img src="asset/gambar/download (6).jpeg" alt=""><div class="card-info"><h3>Nissan</h3><p>32 listings</p></div></div>
+  <div class="card" id="mustang"><img src="asset/gambar/download (7).jpeg" alt=""><div class="card-info"><h3>Mustang</h3><p>49 listings</p></div></div>
+  <div class="card" id="mazda"><img src="asset/gambar/download (8).jpeg" alt=""><div class="card-info"><h3>Mazda</h3><p>63 listings</p></div></div>
+  <div class="card" id="bmw"><img src="asset/gambar/download (9).jpeg" alt=""><div class="card-info"><h3>BMW</h3><p>86 listings</p></div></div>
+  <div class="card" id="bugati"><img src="asset/gambar/download (10).jpeg" alt=""><div class="card-info"><h3>Bugati</h3><p>91 listings</p></div></div>
+</div>
+
+    <div class="dots">
+      <span class="dot active" onclick="moveTo(0)"></span>
+      <span class="dot" onclick="moveTo(1)"></span>
+    </div>
+  </div>
+</section>
+
+
+<!--year-->
+<section id="year" class="year-car">
+  <div class="section-header">
+    <p class="section-subtitle">My Best Car</p>
+    <h2 class="section-title">These are my top 3 best cars</h2>
+  </div>
+
+  <div class="card-container">
+    <!-- Card 1 -->
+    <div class="place-card">
+      <div class="image-wrapper">
+        <img src="asset/gambar/download (4).jpeg" alt="Place 1">
+        <div class="rating">★★★★★</div>
+        <div class="date-circle">
+          <span class="date-day">28</span>
+          <span class="date-month">August</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>Phorse</h3>
+        <p>merek mobil mewah asal Jerman, yang dikenal dengan mobil sport performa tinggi, SUV, dan sedan.</p>
+        <div class="card-buttons">
+          <button class="btn">Add to Favorites</button>
+          <button class="btn btn-outline">Continue Reading</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="place-card">
+      <div class="image-wrapper">
+        <img src="asset/gambar/download (5).jpeg" alt="Place 2">
+        <div class="rating">★★★★★</div>
+        <div class="date-circle">
+          <span class="date-day">20</span>
+          <span class="date-month">September</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>lamborgini</h3>
+        <p>merek dan produsen mobil mewah asal Italia. Fasilitas produksi dan kantor pusat Lamborghini berlokasi di Sant'Agata Bolognese , Italia..</p>
+        <div class="card-buttons">
+          <button class="btn">Add to Favorites</button>
+          <button class="btn btn-outline">Continue Reading</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="place-card">
+      <div class="image-wrapper">
+        <img src="asset/gambar/download (6).jpeg" alt="Place 3">
+        <div class="rating">★★★★☆</div>
+        <div class="date-circle">
+          <span class="date-day">12</span>
+          <span class="date-month">October</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>Nissan</h3>
+        <p class="category">Category Three</p>
+        <p>salah satu raksasa produsen mobil yang lahir di Jepang. Ia menjadi produsen multinasional yang memproduksi mobil, truk, bus, dan bahkan satelit komunikasi, dan kapal pesiar. Saat ini nama besar Nissan terdengar hampir di seluruh dunia..</p>
+        <div class="card-buttons">
+          <button class="btn">Add to Favorites</button>
+          <button class="btn btn-outline">Continue Reading</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- servis -->
+<section id="servis" class="container">
+  <section id="pricing-tables" class="pricing-section">
+    <p class="section-subtitle">understanding</p>
+    <h1 class="section-title">several things to pay attention to in the automotive world of cars</h1>
+
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <div class="card-header">
+          <h2>Speed</h2>
+          <p class="price">50%<span>/KM</span></p>
+        </div>
+        <div class="card-body">
+          <ul>
+            <p>Kecepatan merupakan salah satu faktor penting dalam menilai performa sebuah mobil. Kecepatan tidak hanya berarti seberapa cepat mobil bisa melaju, tetapi juga mencakup kemampuan akselerasi atau seberapa cepat mobil mencapai kecepatan tertentu dari posisi diam. </p>
+          </ul>
+          <button class="buy-button">Learn Now</button>
+        </div>
+      </div>
+
+      <div class="pricing-card highlight">
+        <div class="card-header">
+          <h2>Models</h2>
+          <p class="price">25%</p>
+        </div>
+        <div class="card-body">
+          <ul>
+            <p>Kecepatan merupakan salah satu faktor penting dalam menilai performa sebuah mobil. Kecepatan tidak hanya berarti seberapa cepat mobil bisa melaju, tetapi juga mencakup kemampuan akselerasi atau seberapa cepat mobil mencapai kecepatan tertentu dari posisi diam. </p>
+          </ul>
+          <button class="buy-button">Learn Now</button>
+        </div>
+      </div>
+
+      <div class="pricing-card">
+        <div class="card-header">
+          <h2>Series</h2>
+          <p class="price">25%<span>/Serial</span></p>
+        </div>
+        <div class="card-body">
+          <ul>
+            <p>Kecepatan merupakan salah satu faktor penting dalam menilai performa sebuah mobil. Kecepatan tidak hanya berarti seberapa cepat mobil bisa melaju, tetapi juga mencakup kemampuan akselerasi atau seberapa cepat mobil mencapai kecepatan tertentu dari posisi diam. </p>
+          </ul>
+          <button class="buy-button">Learn Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- contact -->
+   <section id="contact-us-top" class="contact-top-section">
+        <p class="contact-top-subtitle">Contact Us</p>
+        <h2 class="contact-top-title">Felix</h2>
+        <button class="talk-to-us-button">Talk to us</button>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column footer-about">
+                <div class="footer-logo">Location</div>
+                <p>Location in West Jakarta Thank you for reading this website.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon-circle"><img src="asset/gambar/downloadf1.png" alt="Facebook"></a>
+                    <a href="#" class="social-icon-circle"><img src="asset/gambar/downloadf2.png" alt="Twitter"></a>
+                    <a href="#" class="social-icon-circle"><img src="asset/gambar/downloadf3.png" alt="LinkedIn"></a>
+                    <a href="#" class="social-icon-circle"><img src="asset/gambar/wa.jpeg" alt="Whatsup"></a>
+                </div>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#">&#9642; Help FAQs</a></li>
+                    <li><a href="#">&#9642; Register</a></li>
+                    <li><a href="#">&#9642; Login</a></li>
+                    <li><a href="#">&#9642; My Profile</a></li>
+                    <li><a href="#">&#9642; How It Works?</a></li>
+                    <li><a href="#">&#9642; More About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3></h3>
+                <ul>
+                    <li><a href="#">&#9642; Our Clients</a></li>
+                    <li><a href="#">&#9642; Partnerships</a></li>
+                    <li><a href="#">&#9642; Blog Entries</a></li>
+                    <li><a href="#">&#9642; Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h3>Contact Information</h3>
+                <p>Praesent iaculis gravida elementum. Proin fermentum neque facilisis semper pharetra. Sed vestibulum vehicula tincidunt.</p>
+                <p>Phone: <a href="tel:010-020-0950">896-8397-6689</a></p>
+                <p>Email: <a href="mailto:hi@company.co">felix@gmail.com</a></p>
+                <p>Address: <a href="#">west jakarta</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2018 Company felix - Design <a href="https://www.tooplate.com/" target="_blank">Template Mo</a></p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
